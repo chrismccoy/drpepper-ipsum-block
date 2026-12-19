@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "drpepper-ipsum/generator",
+  "title": "Dr Pepper Ipsum",
+  "category": "text",
+  "description": "Generate Dr Pepper flavored lorem ipsum placeholder text. Editable after generation.",
+  "textdomain": "drpepper-ipsum",
+  "editorScript": "file:./block.js",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "spacing": {
+      "margin": true,
+      "padding": true
+    }
+  },
+  "attributes": {
+    "paragraphs": {
+      "type": "number",
+      "default": 3
+    }
+  },
+  "keywords": ["lorem", "ipsum", "placeholder", "dr pepper", "soda", "text"]
+}
